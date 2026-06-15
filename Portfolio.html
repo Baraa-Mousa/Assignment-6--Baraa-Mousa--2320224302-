@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Animated Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<style>
+    :root {
+        --main-color: #556b2f;
+        --dark-color: #f5f0e6;
+        --card-color: #e8dfcf;
+        --text-color: #3d3d3d;
+        --radius: 10px;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: var(--dark-color);
+        color: var(--text-color);
+    }
+
+    /* navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 60px;
+        background-color: var(--main-color);
+    }
+
+    .navbar h2 {
+        color: #f5f0e6;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 20px;
+        list-style: none;
+    }
+
+    .nav-link {
+        color: #f5f0e6;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .nav-link:hover {
+        color: #ffffff;
+    }
+
+    /* hero */
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+        animation: fadeInUp 1s ease;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        margin: 10px 0;
+    }
+
+    .hero h3 {
+        color: var(--main-color);
+        margin-bottom: 15px;
+    }
+
+    .hello {
+        color: var(--main-color);
+    }
+
+    .hero-buttons {
+        margin-top: 25px;
+    }
+
+    .btn {
+        display: inline-block;
+        background-color: var(--main-color);
+        color: #f5f0e6;
+        padding: 10px 18px;
+        border-radius: var(--radius);
+        text-decoration: none;
+        margin: 5px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: translateY(-4px);
+    }
+
+    /* skills */
+    .skills {
+        text-align: center;
+        padding: 50px 60px;
+    }
+
+    .skills h2,
+    .projects h2,
+    .contact h2 {
+        color: var(--main-color);
+        margin-bottom: 10px;
+    }
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-top: 30px;
+    }
+
+    .skill-card {
+        background-color: var(--card-color);
+        padding: 22px;
+        border-radius: var(--radius);
+        transition: 0.3s;
+    }
+
+    .skill-card:hover {
+        transform: scale(1.05);
+    }
+
+    /* projects */
+    .projects {
+        text-align: center;
+        padding: 50px 60px;
+    }
+
+    .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-top: 30px;
+    }
+
+    .project-card {
+        background-color: var(--card-color);
+        border-radius: var(--radius);
+        overflow: hidden;
+        transition: 0.3s;
+    }
+
+    .project-card:hover {
+        transform: scale(1.03);
+    }
+
+    .project-card img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .project-card h3 {
+        margin-top: 12px;
+    }
+
+    .project-card p {
+        margin: 8px 0;
+    }
+
+    .project-card a {
+        display: inline-block;
+        color: var(--main-color);
+        text-decoration: none;
+        margin-bottom: 15px;
+    }
+
+    /* contact */
+    .contact {
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .contact-links {
+        margin-top: 20px;
+    }
+
+    .contact-links a {
+        color: var(--main-color);
+        text-decoration: none;
+        margin: 0 8px;
+    }
+
+    /* footer */
+    footer {
+        text-align: center;
+        padding: 18px;
+        background-color: var(--main-color);
+        color: #f5f0e6;
+    }
+
+    /* simple animation */
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(25px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+
+<body>
+
+    <nav class="navbar">
+        <h2>Portfolio</h2>
+
+        <ul class="nav-links">
+            <li><a class="nav-link" href="#">Home</a></li>
+            <li><a class="nav-link" href="#">Skills</a></li>
+            <li><a class="nav-link" href="#">Projects</a></li>
+            <li><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <p class="hello">Hello, I am</p>
+        <h1>Baraa</h1>
+        <h3>Front-End Developer</h3>
+        <p>I create beautiful, responsive, and animated web experiences using modern CSS techniques.</p>
+
+        <div class="hero-buttons">
+            <a href="#" class="btn">View My Work</a>
+            <a href="#" class="btn second-btn">Get In Touch</a>
+        </div>
+    </section>
+
+    <section class="skills">
+        <h2>My Skills</h2>
+        <p>Technologies and tools I work with</p>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <span>📄</span>
+                <h3>HTML5</h3>
+                <p>Semantic markup and accessibility</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🎨</span>
+                <h3>CSS3</h3>
+                <p>Animations, Grid, Flexbox</p>
+            </div>
+
+            <div class="skill-card">
+                <span>⚡</span>
+                <h3>JavaScript</h3>
+                <p>ES6+, DOM manipulation</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🛠</span>
+                <h3>Git & GitHub</h3>
+                <p>Version control and collaboration</p>
+            </div>
+
+            <div class="skill-card">
+                <span>📱</span>
+                <h3>Responsive Design</h3>
+                <p>Mobile-first approach</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🌟</span>
+                <h3>Bootstrap</h3>
+                <p>Rapid UI development</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects">
+        <h2>My Projects</h2>
+        <p>Some of my recent work</p>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f" alt="Project 1">
+                <div class="project-overlay">
+                    <h3>E-Commerce Dashboard</h3>
+                    <p>HTML, CSS, JavaScript</p>
+                    <a href="#">View Project</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Project 2">
+                <div class="project-overlay">
+                    <h3>Weather Application</h3>
+                    <p>JavaScript, API Integration</p>
+                    <a href="#">View Project</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c" alt="Project 3">
+                <div class="project-overlay">
+                    <h3>Mobile App Landing</h3>
+                    <p>HTML, CSS, Bootstrap</p>
+                    <a href="#">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Get In Touch</h2>
+        <p>Feel free to reach out for collaborations or just a friendly chat</p>
+
+        <div class="contact-links">
+            <a href="#">Email</a>
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Twitter</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Built with pure CSS animations | Al-Aqsa University - Web Development 1</p>
+    </footer>
+
+</body>
+
+</html>
